@@ -51,6 +51,13 @@
       "description": "Vocabulario sobre encuentros, citas, relaciones y rasgos de personalidad.",
       "icon": "💞",
       "difficulty": "beginner"
+    },
+    {
+      "id": "visitas-y-decisiones",
+      "name": "Visitas y Decisiones",
+      "description": "Vocabulario sobre visitas, decisiones y relaciones, y frases para planear una ruta por Barcelona.",
+      "icon": "🚲",
+      "difficulty": "beginner"
     }
   ]
 }

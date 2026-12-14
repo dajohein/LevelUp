@@ -1,0 +1,511 @@
+{
+  "id": "visitas-y-decisiones",
+  "name": "Visitas y Decisiones",
+  "description": "Vocabulario sobre visitas, decisiones y relaciones, y frases para planear una ruta por Barcelona.",
+  "icon": "🚲",
+  "difficulty": "beginner",
+  "words": [
+    {
+      "id": "visitas-y-decisiones:1",
+      "term": "el acceso",
+      "definition": "de toegang",
+      "direction": "definition-to-term",
+      "category": "lugares",
+      "context": {
+        "sentence": "El acceso al museo es gratis los domingos.",
+        "translation": "De toegang tot het museum is op zondag gratis.",
+        "sentenceWithBlank": "{BLANK} al museo es gratis los domingos."
+      },
+      "synonyms": []
+    },
+    {
+      "id": "visitas-y-decisiones:2",
+      "term": "el espacio",
+      "definition": "de ruimte",
+      "direction": "definition-to-term",
+      "category": "lugares",
+      "context": {
+        "sentence": "En mi habitación no hay mucho espacio.",
+        "translation": "In mijn kamer is niet veel ruimte.",
+        "sentenceWithBlank": "En mi habitación no hay mucho {BLANK}."
+      },
+      "synonyms": []
+    },
+    {
+      "id": "visitas-y-decisiones:3",
+      "term": "el secreto",
+      "definition": "het geheim",
+      "direction": "definition-to-term",
+      "category": "conceptos",
+      "context": {
+        "sentence": "No puedo contarte el secreto.",
+        "translation": "Ik kan je het geheim niet vertellen.",
+        "sentenceWithBlank": "No puedo contarte {BLANK}."
+      },
+      "synonyms": []
+    },
+    {
+      "id": "visitas-y-decisiones:4",
+      "term": "el vestido",
+      "definition": "de jurk",
+      "direction": "definition-to-term",
+      "category": "ropa",
+      "context": {
+        "sentence": "Ella lleva un vestido rojo a la fiesta.",
+        "translation": "Ze draagt een rode jurk naar het feest.",
+        "sentenceWithBlank": "Ella lleva un {BLANK} rojo a la fiesta."
+      },
+      "synonyms": []
+    },
+    {
+      "id": "visitas-y-decisiones:5",
+      "term": "el sombrero",
+      "definition": "de hoed",
+      "direction": "definition-to-term",
+      "category": "ropa",
+      "context": {
+        "sentence": "Mi abuelo siempre lleva un sombrero.",
+        "translation": "Mijn opa draagt altijd een hoed.",
+        "sentenceWithBlank": "Mi abuelo siempre lleva un {BLANK}."
+      },
+      "synonyms": []
+    },
+    {
+      "id": "visitas-y-decisiones:6",
+      "term": "el resultado",
+      "definition": "het resultaat",
+      "direction": "definition-to-term",
+      "category": "conceptos",
+      "context": {
+        "sentence": "El resultado del examen fue muy bueno.",
+        "translation": "Het resultaat van het examen was heel goed.",
+        "sentenceWithBlank": "{BLANK} del examen fue muy bueno."
+      },
+      "synonyms": []
+    },
+    {
+      "id": "visitas-y-decisiones:7",
+      "term": "el/la visitante",
+      "definition": "de bezoeker",
+      "direction": "definition-to-term",
+      "category": "personas",
+      "context": {
+        "sentence": "Cada visitante recibe un mapa de la ciudad.",
+        "translation": "Elke bezoeker krijgt een plattegrond van de stad.",
+        "sentenceWithBlank": "Cada {BLANK} recibe un mapa de la ciudad."
+      },
+      "synonyms": ["el visitante", "la visitante"]
+    },
+    {
+      "id": "visitas-y-decisiones:8",
+      "term": "mandar",
+      "definition": "sturen",
+      "direction": "definition-to-term",
+      "category": "verbos",
+      "context": {
+        "sentence": "Te voy a mandar las fotos por móvil.",
+        "translation": "Ik ga je de foto's via de mobiel sturen.",
+        "sentenceWithBlank": "Te voy a {BLANK} las fotos por móvil."
+      },
+      "synonyms": ["enviar"]
+    },
+    {
+      "id": "visitas-y-decisiones:9",
+      "term": "elegir (i)",
+      "definition": "kiezen",
+      "direction": "definition-to-term",
+      "category": "verbos",
+      "context": {
+        "sentence": "No sé qué ruta elegir.",
+        "translation": "Ik weet niet welke route ik moet kiezen.",
+        "sentenceWithBlank": "No sé qué ruta {BLANK}."
+      },
+      "synonyms": ["elegir"]
+    },
+    {
+      "id": "visitas-y-decisiones:10",
+      "term": "pelearse",
+      "definition": "ruzie maken",
+      "direction": "definition-to-term",
+      "category": "verbos",
+      "context": {
+        "sentence": "Mis hermanos no deben pelearse por el mando.",
+        "translation": "Mijn broers moeten geen ruzie maken om de afstandsbediening.",
+        "sentenceWithBlank": "Mis hermanos no deben {BLANK} por el mando."
+      },
+      "synonyms": []
+    },
+    {
+      "id": "visitas-y-decisiones:11",
+      "term": "ocurrir",
+      "definition": "gebeuren",
+      "direction": "definition-to-term",
+      "category": "verbos",
+      "context": {
+        "sentence": "Nunca sabes lo que puede ocurrir en un viaje.",
+        "translation": "Je weet nooit wat er op een reis kan gebeuren.",
+        "sentenceWithBlank": "Nunca sabes lo que puede {BLANK} en un viaje."
+      },
+      "synonyms": ["pasar", "suceder"]
+    },
+    {
+      "id": "visitas-y-decisiones:12",
+      "term": "descansar",
+      "definition": "uitrusten",
+      "direction": "definition-to-term",
+      "category": "verbos",
+      "context": {
+        "sentence": "Después de la ruta en bici queremos descansar.",
+        "translation": "Na de fietstocht willen we uitrusten.",
+        "sentenceWithBlank": "Después de la ruta en bici queremos {BLANK}."
+      },
+      "synonyms": []
+    },
+    {
+      "id": "visitas-y-decisiones:13",
+      "term": "acordar (ue)",
+      "definition": "afspreken, overeenkomen",
+      "direction": "definition-to-term",
+      "category": "verbos",
+      "context": {
+        "sentence": "Tenemos que acordar la hora de salida.",
+        "translation": "We moeten de vertrektijd afspreken.",
+        "sentenceWithBlank": "Tenemos que {BLANK} la hora de salida."
+      },
+      "synonyms": ["acordar"]
+    },
+    {
+      "id": "visitas-y-decisiones:14",
+      "term": "compartir",
+      "definition": "delen",
+      "direction": "definition-to-term",
+      "category": "verbos",
+      "context": {
+        "sentence": "Vamos a compartir una pizza.",
+        "translation": "We gaan een pizza delen.",
+        "sentenceWithBlank": "Vamos a {BLANK} una pizza."
+      },
+      "synonyms": []
+    },
+    {
+      "id": "visitas-y-decisiones:15",
+      "term": "la base",
+      "definition": "de basis",
+      "direction": "definition-to-term",
+      "category": "conceptos",
+      "context": {
+        "sentence": "El respeto es la base de la amistad.",
+        "translation": "Respect is de basis van vriendschap.",
+        "sentenceWithBlank": "El respeto es {BLANK} de la amistad."
+      },
+      "synonyms": []
+    },
+    {
+      "id": "visitas-y-decisiones:16",
+      "term": "la decisión",
+      "definition": "het besluit",
+      "direction": "definition-to-term",
+      "category": "conceptos",
+      "context": {
+        "sentence": "Es una decisión difícil.",
+        "translation": "Het is een moeilijk besluit.",
+        "sentenceWithBlank": "Es una {BLANK} difícil."
+      },
+      "synonyms": []
+    },
+    {
+      "id": "visitas-y-decisiones:17",
+      "term": "la solución",
+      "definition": "de oplossing",
+      "direction": "definition-to-term",
+      "category": "conceptos",
+      "context": {
+        "sentence": "Tengo una solución para tu problema.",
+        "translation": "Ik heb een oplossing voor je probleem.",
+        "sentenceWithBlank": "Tengo una {BLANK} para tu problema."
+      },
+      "synonyms": []
+    },
+    {
+      "id": "visitas-y-decisiones:18",
+      "term": "la invitación",
+      "definition": "de uitnodiging",
+      "direction": "definition-to-term",
+      "category": "eventos",
+      "context": {
+        "sentence": "Ayer recibí una invitación para la boda.",
+        "translation": "Gisteren kreeg ik een uitnodiging voor de bruiloft.",
+        "sentenceWithBlank": "Ayer recibí una {BLANK} para la boda."
+      },
+      "synonyms": []
+    },
+    {
+      "id": "visitas-y-decisiones:19",
+      "term": "la libertad",
+      "definition": "de vrijheid",
+      "direction": "definition-to-term",
+      "category": "conceptos",
+      "context": {
+        "sentence": "En vacaciones me gusta la libertad.",
+        "translation": "Op vakantie houd ik van de vrijheid.",
+        "sentenceWithBlank": "En vacaciones me gusta {BLANK}."
+      },
+      "synonyms": []
+    },
+    {
+      "id": "visitas-y-decisiones:20",
+      "term": "la relación",
+      "definition": "de relatie",
+      "direction": "definition-to-term",
+      "category": "relaciones",
+      "context": {
+        "sentence": "Su relación es muy especial.",
+        "translation": "Hun relatie is heel bijzonder.",
+        "sentenceWithBlank": "Su {BLANK} es muy especial."
+      },
+      "synonyms": []
+    },
+    {
+      "id": "visitas-y-decisiones:21",
+      "term": "la decoración",
+      "definition": "de versiering",
+      "direction": "definition-to-term",
+      "category": "eventos",
+      "context": {
+        "sentence": "Nosotros hacemos la decoración para la fiesta.",
+        "translation": "Wij maken de versiering voor het feest.",
+        "sentenceWithBlank": "Nosotros hacemos {BLANK} para la fiesta."
+      },
+      "synonyms": []
+    },
+    {
+      "id": "visitas-y-decisiones:22",
+      "term": "la alegría",
+      "definition": "de vreugde",
+      "direction": "definition-to-term",
+      "category": "sentimientos",
+      "context": {
+        "sentence": "Los niños gritan de alegría.",
+        "translation": "De kinderen schreeuwen van vreugde.",
+        "sentenceWithBlank": "Los niños gritan de {BLANK}."
+      },
+      "synonyms": []
+    },
+    {
+      "id": "visitas-y-decisiones:23",
+      "term": "la confianza",
+      "definition": "het vertrouwen",
+      "direction": "definition-to-term",
+      "category": "sentimientos",
+      "context": {
+        "sentence": "Tengo mucha confianza en ti.",
+        "translation": "Ik heb veel vertrouwen in jou.",
+        "sentenceWithBlank": "Tengo mucha {BLANK} en ti."
+      },
+      "synonyms": []
+    },
+    {
+      "id": "visitas-y-decisiones:24",
+      "term": "la gripe",
+      "definition": "de griep",
+      "direction": "definition-to-term",
+      "category": "salud",
+      "context": {
+        "sentence": "No voy al colegio porque tengo la gripe.",
+        "translation": "Ik ga niet naar school omdat ik griep heb.",
+        "sentenceWithBlank": "No voy al colegio porque tengo {BLANK}."
+      },
+      "synonyms": []
+    },
+    {
+      "id": "visitas-y-decisiones:25",
+      "term": "a menudo",
+      "definition": "vaak",
+      "direction": "definition-to-term",
+      "category": "adverbios",
+      "context": {
+        "sentence": "Vamos a menudo a la playa.",
+        "translation": "We gaan vaak naar het strand.",
+        "sentenceWithBlank": "Vamos {BLANK} a la playa."
+      },
+      "synonyms": []
+    },
+    {
+      "id": "visitas-y-decisiones:26",
+      "term": "a veces",
+      "definition": "soms",
+      "direction": "definition-to-term",
+      "category": "adverbios",
+      "context": {
+        "sentence": "A veces como en casa de mi abuela.",
+        "translation": "Soms eet ik bij mijn oma.",
+        "sentenceWithBlank": "{BLANK} como en casa de mi abuela."
+      },
+      "synonyms": []
+    },
+    {
+      "id": "visitas-y-decisiones:27",
+      "term": "ancho/-a",
+      "definition": "breed",
+      "direction": "definition-to-term",
+      "category": "adjetivos",
+      "context": {
+        "sentence": "La calle es muy ancha.",
+        "translation": "De straat is heel breed.",
+        "sentenceWithBlank": "La calle es muy {BLANK}."
+      },
+      "synonyms": ["ancho", "ancha"]
+    },
+    {
+      "id": "visitas-y-decisiones:28",
+      "term": "como",
+      "definition": "als, omdat",
+      "direction": "definition-to-term",
+      "category": "conjunciones",
+      "context": {
+        "sentence": "Como llueve, nos quedamos en casa.",
+        "translation": "Omdat het regent, blijven we thuis.",
+        "sentenceWithBlank": "{BLANK} llueve, nos quedamos en casa."
+      },
+      "synonyms": []
+    },
+    {
+      "id": "visitas-y-decisiones:29",
+      "term": "mejor",
+      "definition": "beter, beste",
+      "direction": "definition-to-term",
+      "category": "adjetivos",
+      "context": {
+        "sentence": "Esta ruta es mejor que la otra.",
+        "translation": "Deze route is beter dan de andere.",
+        "sentenceWithBlank": "Esta ruta es {BLANK} que la otra."
+      },
+      "synonyms": []
+    },
+    {
+      "id": "visitas-y-decisiones:30",
+      "term": "peor",
+      "definition": "slechter",
+      "direction": "definition-to-term",
+      "category": "adjetivos",
+      "context": {
+        "sentence": "El tiempo hoy es peor que ayer.",
+        "translation": "Het weer is vandaag slechter dan gisteren.",
+        "sentenceWithBlank": "El tiempo hoy es {BLANK} que ayer."
+      },
+      "synonyms": []
+    },
+    {
+      "id": "visitas-y-decisiones:31",
+      "term": "¿Buenas tardes, puedo ayudarte?",
+      "definition": "Goedemiddag, kan ik je helpen?",
+      "direction": "definition-to-term",
+      "category": "preguntas turismo",
+      "synonyms": []
+    },
+    {
+      "id": "visitas-y-decisiones:32",
+      "term": "¿Qué quieres hacer en Barcelona?",
+      "definition": "Wat wil je doen in Barcelona?",
+      "direction": "definition-to-term",
+      "category": "preguntas turismo",
+      "synonyms": []
+    },
+    {
+      "id": "visitas-y-decisiones:33",
+      "term": "¿Ya has estado alguna vez en Barcelona?",
+      "definition": "Ben je al eens in Barcelona geweest?",
+      "direction": "definition-to-term",
+      "category": "preguntas turismo",
+      "synonyms": []
+    },
+    {
+      "id": "visitas-y-decisiones:34",
+      "term": "¿Qué te parece una ruta en bici por la ciudad?",
+      "definition": "Wat dacht je van een fietstocht door de stad?",
+      "direction": "definition-to-term",
+      "category": "preguntas turismo",
+      "synonyms": []
+    },
+    {
+      "id": "visitas-y-decisiones:35",
+      "term": "¿Qué ruta quieres hacer?",
+      "definition": "Welke route wil je doen?",
+      "direction": "definition-to-term",
+      "category": "preguntas turismo",
+      "synonyms": []
+    },
+    {
+      "id": "visitas-y-decisiones:36",
+      "term": "Muy bien, son 15 euros, por favor.",
+      "definition": "Prima, dat is dan 15 euro, alsjeblieft.",
+      "direction": "definition-to-term",
+      "category": "preguntas turismo",
+      "synonyms": []
+    },
+    {
+      "id": "visitas-y-decisiones:37",
+      "term": "¡Que te lo pases muy bien!",
+      "definition": "Veel plezier!",
+      "direction": "definition-to-term",
+      "category": "preguntas turismo",
+      "synonyms": []
+    },
+    {
+      "id": "visitas-y-decisiones:38",
+      "term": "Me gustaría saber qué puedo hacer en Barcelona.",
+      "definition": "Ik wil graag weten wat er in Barcelona te doen is.",
+      "direction": "definition-to-term",
+      "category": "respuestas turismo",
+      "synonyms": []
+    },
+    {
+      "id": "visitas-y-decisiones:39",
+      "term": "Me gusta hacer algo deportivo. / Los museos no me gustan mucho.",
+      "definition": "Ik houd ervan iets sportiefs te doen. / Ik vind musea niet zo leuk.",
+      "direction": "definition-to-term",
+      "category": "respuestas turismo",
+      "synonyms": []
+    },
+    {
+      "id": "visitas-y-decisiones:40",
+      "term": "No, esta es la primera vez. / Sí, he estado una vez en Barcelona.",
+      "definition": "Nee, dit is de eerste keer. / Ja, ik ben één keer in Barcelona geweest.",
+      "direction": "definition-to-term",
+      "category": "respuestas turismo",
+      "synonyms": []
+    },
+    {
+      "id": "visitas-y-decisiones:41",
+      "term": "¡Hacer una ruta en bici me parece genial!",
+      "definition": "Een fietstocht maken lijkt me geweldig!",
+      "direction": "definition-to-term",
+      "category": "respuestas turismo",
+      "synonyms": []
+    },
+    {
+      "id": "visitas-y-decisiones:42",
+      "term": "Quiero hacer la ruta larga de dos horas.",
+      "definition": "Ik wil de lange route van twee uur doen.",
+      "direction": "definition-to-term",
+      "category": "respuestas turismo",
+      "synonyms": []
+    },
+    {
+      "id": "visitas-y-decisiones:43",
+      "term": "Aquí tiene los 15 euros.",
+      "definition": "Alstublieft, 15 euro.",
+      "direction": "definition-to-term",
+      "category": "respuestas turismo",
+      "synonyms": []
+    },
+    {
+      "id": "visitas-y-decisiones:44",
+      "term": "Muchas gracias por su ayuda. ¡Adiós!",
+      "definition": "Bedankt voor uw hulp. Dag!",
+      "direction": "definition-to-term",
+      "category": "respuestas turismo",
+      "synonyms": []
+    }
+  ]
+}
